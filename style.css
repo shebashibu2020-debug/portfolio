@@ -1,0 +1,46 @@
+body {
+    background: linear-gradient(lightblue, cyan);
+    background-attachment: fixed;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+    font-size: 8em;
+    text-align: center;
+
+}
+
+#box1 {
+    background-color: gray;
+    background-image: url("fly.gif");
+    background-size: cover;
+    background-position: center;
+
+}
+
+#box2 {
+    background-color: gray;
+    background-image: url("bird.gif");
+    background-size: cover;
+    background-position: center;
+} 
+
+#box3 {
+    background-color: gray; 
+    background-image: url("fly.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+#box4 {
+    background-color: gray; 
+    background-image: url("bird.gif");
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    display: flex;
+}
